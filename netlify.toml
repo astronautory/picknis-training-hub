@@ -2,5 +2,8 @@
   command = "npm run build"
   publish = ".next"
 
+[functions]
+  included_files = ["picknis-pickleball.db"]
+
 [[plugins]]
   package = "@netlify/plugin-nextjs"
