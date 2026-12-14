@@ -1,0 +1,37 @@
+import type { CollectionConfig } from 'payload'
+
+export const Partners: CollectionConfig = {
+  slug: 'partners',
+  admin: {
+    useAsTitle: 'name',
+    defaultColumns: ['name', 'websiteUrl', 'order'],
+  },
+  access: {
+    read: () => true,
+  },
+  fields: [
+    {
+      name: 'name',
+      type: 'text',
+      required: true,
+    },
+    {
+      name: 'logo',
+      type: 'upload',
+      relationTo: 'media',
+    },
+    {
+      name: 'fallbackLogo',
+      type: 'text',
+    },
+    {
+      name: 'websiteUrl',
+      type: 'text',
+    },
+    {
+      name: 'order',
+      type: 'number',
+      defaultValue: 0,
+    },
+  ],
+}
