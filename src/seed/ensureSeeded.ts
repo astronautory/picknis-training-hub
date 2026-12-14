@@ -94,7 +94,7 @@ export async function runSeed(force = false): Promise<void> {
       crmEmbedSubtitle:
         'Submit your training or court session request through our CRM form, or message us directly on WhatsApp for immediate scheduling.',
       crmEmbedMode: 'iframe_url',
-      crmEmbedUrl: 'http://127.0.0.1:5173/?request=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+      crmEmbedUrl: 'https://picknis-os-qa.b-n-s.workers.dev/?request=a44b05dead0a448dac515ac6d2bebb06',
       crmEmbedHeight: 780,
       seoTitle: 'Picknis Training Hub | Pickleball Vietnam',
       seoDescription:
@@ -121,7 +121,7 @@ export async function runSeed(force = false): Promise<void> {
       crmEmbedSubtitle:
         'Gửi yêu cầu đặt sân hoặc lịch tập trực tiếp qua form CRM bên dưới, hoặc nhắn WhatsApp để được sắp lịch nhanh nhất.',
       crmEmbedMode: 'iframe_url',
-      crmEmbedUrl: 'http://127.0.0.1:5173/?request=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+      crmEmbedUrl: 'https://picknis-os-qa.b-n-s.workers.dev/?request=a44b05dead0a448dac515ac6d2bebb06',
       crmEmbedHeight: 780,
       seoTitle: 'Picknis Training Hub | Pickleball Vietnam',
       seoDescription:

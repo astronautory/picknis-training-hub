@@ -137,7 +137,7 @@ export const SiteSettings: GlobalConfig = {
               name: 'crmEmbedUrl',
               type: 'text',
               label: 'CRM Booking Form URL',
-              defaultValue: 'http://127.0.0.1:5173/?request=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+              defaultValue: 'https://picknis-os-qa.b-n-s.workers.dev/?request=a44b05dead0a448dac515ac6d2bebb06',
               admin: {
                 description: 'Paste the full https://... embed URL from your CRM here. Leave empty to show the ready-to-connect placeholder on /contact.',
                 condition: (_, siblingData) => siblingData?.crmEmbedMode === 'iframe_url',
