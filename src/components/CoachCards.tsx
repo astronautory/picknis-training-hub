@@ -15,6 +15,7 @@ export interface CoachCardData {
   languages?: string | null
   highlights?: { text: string; id?: string | null }[] | null
   photoUrl?: string | null
+  hoverPhotoUrl?: string | null
   activeNow?: boolean | null
 }
 

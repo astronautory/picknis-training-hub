@@ -164,7 +164,9 @@ export function getFallbackSiteData(locale: Locale) {
         name: 'Trọng Picknis',
         dupr: '4.88 (Peak: 5.2)',
         photo: null,
-        fallbackImage: '/images/coaches/trong-portrait.jpg',
+        fallbackImage: '/images/coaches/trong-full.jpg',
+        hoverPhoto: null,
+        fallbackHoverImage: '/images/coaches/trong-half.jpg',
         isActive: true,
         activeNow: true,
         specialty: isVi ? 'Chiến thuật & Ra quyết định' : 'Game Strategy & Decision-Making',
@@ -184,7 +186,9 @@ export function getFallbackSiteData(locale: Locale) {
         name: 'Coach Max',
         dupr: '4.879 (Peak: 5.2)',
         photo: null,
-        fallbackImage: '/images/coaches/max-portrait.jpg',
+        fallbackImage: '/images/coaches/max-full.jpg',
+        hoverPhoto: null,
+        fallbackHoverImage: '/images/coaches/max-half.jpg',
         isActive: true,
         activeNow: true,
         specialty: isVi ? 'Kiểm soát Kitchen & Di chuyển chân' : 'Kitchen Control & Footwork',
@@ -204,7 +208,9 @@ export function getFallbackSiteData(locale: Locale) {
         name: 'Coach Carlos',
         dupr: 'Peak: 5.2',
         photo: null,
-        fallbackImage: '/images/coaches/carlos-portrait.jpg',
+        fallbackImage: '/images/coaches/carlos-full.jpg',
+        hoverPhoto: null,
+        fallbackHoverImage: '/images/coaches/carlos-half.jpg',
         isActive: true,
         activeNow: true,
         specialty: isVi
@@ -219,6 +225,123 @@ export function getFallbackSiteData(locale: Locale) {
           { id: 'ch8', text: isVi ? 'Phản công (Counters)' : 'Counters' },
           { id: 'ch9', text: isVi ? 'Kỹ năng Reset' : 'Resets' },
           { id: 'ch10', text: isVi ? 'Chuyển trạng thái giữa sân (Mid court transition)' : 'Mid court transition game' },
+        ],
+      },
+      {
+        id: 'c-van',
+        slug: 'coach-van',
+        name: 'Coach Van',
+        dupr: '[TBU]',
+        photo: null,
+        fallbackImage: '/images/coaches/van-full.jpg',
+        hoverPhoto: null,
+        fallbackHoverImage: '/images/coaches/van-half.jpg',
+        isActive: true,
+        activeNow: true,
+        specialty: isVi
+          ? '[TBU] Nền tảng kỹ thuật & Thực chiến'
+          : '[TBU] Fundamentals & Match Play Coaching',
+        tagline: isVi
+          ? '[TBU] Xây dựng sự ổn định, bộ chân và sự tự tin trên sân.'
+          : '[TBU] Building consistent rallies, footwork, and court confidence.',
+        languages: isVi ? '[TBU] Tiếng Việt, Tiếng Anh' : '[TBU] Vietnamese, English',
+        highlights: [
+          {
+            id: 'ch-van-1',
+            text: isVi
+              ? '[TBU] Ổn định cú đánh nền & kỹ thuật drop shot thứ 3'
+              : '[TBU] Groundstroke consistency & third-shot drop mechanics',
+          },
+          {
+            id: 'ch-van-2',
+            text: isVi
+              ? '[TBU] Di chuyển đánh đôi & chuyển trạng thái lên kitchen'
+              : '[TBU] Doubles positioning & kitchen-line transitions',
+          },
+          {
+            id: 'ch-van-3',
+            text: isVi
+              ? '[TBU] Lộ trình bài tập drill cho người chơi đang lên trình'
+              : '[TBU] Structured drill progression for developing players',
+          },
+        ],
+      },
+      {
+        id: 'c-ngoc',
+        slug: 'coach-ngoc',
+        name: 'Coach Ngoc',
+        dupr: '[TBU]',
+        photo: null,
+        fallbackImage: '/images/coaches/ngoc-full.jpg',
+        hoverPhoto: null,
+        fallbackHoverImage: '/images/coaches/ngoc-half.jpg',
+        isActive: true,
+        activeNow: true,
+        specialty: isVi
+          ? '[TBU] Bộ chân, Kiểm soát & Chiến thuật Đôi'
+          : '[TBU] Footwork, Control & Doubles Strategy',
+        tagline: isVi
+          ? '[TBU] Huấn luyện tập trung vào chọn cú đánh thông minh và làm chủ lưới.'
+          : '[TBU] Focused coaching on smart shot selection and net control.',
+        languages: isVi ? '[TBU] Tiếng Việt, Tiếng Anh' : '[TBU] Vietnamese, English',
+        highlights: [
+          {
+            id: 'ch-ngoc-1',
+            text: isVi
+              ? '[TBU] Bài đánh dink mềm & kiểm soát nhịp trên lưới'
+              : '[TBU] Soft-game dinking patterns & patience at the net',
+          },
+          {
+            id: 'ch-ngoc-2',
+            text: isVi
+              ? '[TBU] Phán đoán, nhịp split-step & bao sân hiệu quả'
+              : '[TBU] Anticipation, split-step timing & court coverage',
+          },
+          {
+            id: 'ch-ngoc-3',
+            text: isVi
+              ? '[TBU] Phân tích tình huống thực tế cho các trận đấu'
+              : '[TBU] Practical match-play feedback for competitive games',
+          },
+        ],
+      },
+      {
+        id: 'c-sang',
+        slug: 'coach-sang',
+        name: 'Coach Sang',
+        dupr: '[TBU]',
+        photo: null,
+        fallbackImage: '/images/coaches/sang-full.jpg',
+        hoverPhoto: null,
+        fallbackHoverImage: '/images/coaches/sang-half.jpg',
+        isActive: true,
+        activeNow: true,
+        specialty: isVi
+          ? '[TBU] Bài tập Tốc độ & Thể lực Thi đấu'
+          : '[TBU] Dynamic Drills & Competitive Conditioning',
+        tagline: isVi
+          ? '[TBU] Buổi tập giàu năng lượng giúp cải thiện tốc độ tay và độ ổn định.'
+          : '[TBU] High-energy sessions designed for sharper pace and consistency.',
+        languages: isVi ? '[TBU] Tiếng Việt, Tiếng Anh' : '[TBU] Vietnamese, English',
+        highlights: [
+          {
+            id: 'ch-sang-1',
+            text: isVi
+              ? '[TBU] Phản xạ tay nhanh & volley áp sát vạch kitchen'
+              : '[TBU] Fast-hands volleys & reaction drills at the kitchen line',
+          },
+          {
+            id: 'ch-sang-2',
+            text: isVi
+              ? '[TBU] Kỹ thuật drive tấn công, speed-up & phản công'
+              : '[TBU] Attacking drives, speed-ups & counter-punching',
+          },
+          {
+            id: 'ch-sang-3',
+            text: isVi
+              ? '[TBU] Duy trì cường độ và sức bền trong trận đấu'
+              : '[TBU] Point-play intensity & endurance on court',
+          },
         ],
       },
       {

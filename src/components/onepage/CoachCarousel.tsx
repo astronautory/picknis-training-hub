@@ -37,30 +37,44 @@ export function CoachCarousel({
         }`}
       >
         <div>
-          <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#170b30]">
+          <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#170b30]">
             {coach.photoUrl && (
               <Image
                 src={coach.photoUrl}
                 alt={coach.name}
                 fill
-                className={`object-cover object-top transition-all duration-500 group-hover:scale-105 ${
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className={`object-cover object-top transition-all duration-700 ease-out will-change-transform ${
+                  coach.hoverPhotoUrl
+                    ? 'group-hover:scale-[1.06] group-hover:opacity-0 group-focus-within:scale-[1.06] group-focus-within:opacity-0'
+                    : 'group-hover:scale-105'
+                } ${
                   highlighted
                     ? 'grayscale-0'
                     : 'grayscale-[20%] group-hover:grayscale-0'
                 }`}
               />
             )}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0d0719] via-transparent to-transparent opacity-75" />
+            {coach.hoverPhotoUrl && (
+              <Image
+                src={coach.hoverPhotoUrl}
+                alt={`${coach.name} hover portrait`}
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className="object-cover object-top opacity-0 scale-[1.08] translate-y-3 transition-all duration-700 ease-out will-change-transform group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:scale-100 group-focus-within:translate-y-0"
+              />
+            )}
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0d0719]/85 via-transparent to-transparent opacity-80" />
 
             {highlighted && (
-              <span className="font-mono-label absolute left-4 top-4 inline-flex items-center gap-2 bg-[#b4fff3] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.2em] text-[#0d0719] shadow-lg">
+              <span className="font-mono-label absolute left-3.5 top-3.5 z-10 inline-flex items-center gap-2 bg-[#b4fff3] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.2em] text-[#0d0719] shadow-lg">
                 <span className="h-2 w-2 rounded-full bg-[#0d0719] animate-pulse" />
                 {locale === 'vi' ? 'ĐANG HOẠT ĐỘNG' : 'ACTIVE NOW'}
               </span>
             )}
 
             {coach.dupr && (
-              <span className="font-mono-label absolute bottom-3 left-4 border border-[#b4fff3]/40 bg-[#0d0719]/90 px-2.5 py-1 text-[11px] font-bold text-[#b4fff3]">
+              <span className="font-mono-label absolute bottom-3 left-3.5 z-10 border border-[#b4fff3]/40 bg-[#0d0719]/90 px-2.5 py-1 text-[11px] font-bold text-[#b4fff3]">
                 DUPR {coach.dupr}
               </span>
             )}

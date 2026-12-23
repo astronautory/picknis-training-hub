@@ -204,9 +204,14 @@ export interface Coach {
     | null;
   photo?: (number | null) | Media;
   /**
-   * Local image path fallback (e.g. /images/coaches/trong-portrait.jpg) when no uploaded Media is selected.
+   * Local image path fallback shown by default (e.g. /images/coaches/trong-full.jpg) when no uploaded Media is selected.
    */
   fallbackImage?: string | null;
+  hoverPhoto?: (number | null) | Media;
+  /**
+   * Local image path revealed on hover (e.g. /images/coaches/trong-half.jpg) when no uploaded Hover Media is selected.
+   */
+  fallbackHoverImage?: string | null;
   featuredOnHome?: boolean | null;
   order?: number | null;
   updatedAt: string;
@@ -437,6 +442,8 @@ export interface CoachesSelect<T extends boolean = true> {
       };
   photo?: T;
   fallbackImage?: T;
+  hoverPhoto?: T;
+  fallbackHoverImage?: T;
   featuredOnHome?: T;
   order?: T;
   updatedAt?: T;

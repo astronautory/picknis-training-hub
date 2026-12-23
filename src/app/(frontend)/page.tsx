@@ -59,6 +59,10 @@ export default async function OnePageHome() {
     languages: c.languages,
     highlights: c.highlights,
     photoUrl: resolveMediaUrl(c.photo, c.fallbackImage),
+    hoverPhotoUrl: resolveMediaUrl(
+      (c as { hoverPhoto?: unknown }).hoverPhoto,
+      (c as { fallbackHoverImage?: string | null }).fallbackHoverImage,
+    ),
     activeNow: c.activeNow,
   }))
 

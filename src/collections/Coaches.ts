@@ -87,13 +87,30 @@ export const Coaches: CollectionConfig = {
       name: 'photo',
       type: 'upload',
       relationTo: 'media',
+      label: 'Portrait Photo (Default Full)',
     },
     {
       name: 'fallbackImage',
       type: 'text',
+      label: 'Fallback Default Image (-full)',
       admin: {
         description:
-          'Local image path fallback (e.g. /images/coaches/trong-portrait.jpg) when no uploaded Media is selected.',
+          'Local image path fallback shown by default (e.g. /images/coaches/trong-full.jpg) when no uploaded Media is selected.',
+      },
+    },
+    {
+      name: 'hoverPhoto',
+      type: 'upload',
+      relationTo: 'media',
+      label: 'Portrait Photo on Hover (Half)',
+    },
+    {
+      name: 'fallbackHoverImage',
+      type: 'text',
+      label: 'Fallback Hover Image (-half)',
+      admin: {
+        description:
+          'Local image path revealed on hover (e.g. /images/coaches/trong-half.jpg) when no uploaded Hover Media is selected.',
       },
     },
     {
